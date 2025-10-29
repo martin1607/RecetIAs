@@ -14,7 +14,7 @@ kotlin {
             jvmTarget.set(JvmTarget.JVM_11)
         }
     }
-    
+
     listOf(
         iosArm64(),
         iosSimulatorArm64()
@@ -24,11 +24,13 @@ kotlin {
             isStatic = true
         }
     }
-    
+
     sourceSets {
         androidMain.dependencies {
             implementation(compose.preview)
             implementation(libs.androidx.activity.compose)
+            implementation("dev.gitlive:firebase-auth:1.11.2")
+            implementation("dev.gitlive:firebase-common:1.11.2")
         }
         commonMain.dependencies {
             implementation(compose.runtime)
@@ -39,6 +41,7 @@ kotlin {
             implementation(compose.components.uiToolingPreview)
             implementation(libs.androidx.lifecycle.viewmodelCompose)
             implementation(libs.androidx.lifecycle.runtimeCompose)
+            implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3")
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)
@@ -48,12 +51,12 @@ kotlin {
 
 android {
     namespace = "com.recetias.app"
-    compileSdk = libs.versions.android.compileSdk.get().toInt()
+    compileSdk = 36  // ✅ ACTUALIZADO A 36
 
     defaultConfig {
         applicationId = "com.recetias.app"
-        minSdk = libs.versions.android.minSdk.get().toInt()
-        targetSdk = libs.versions.android.targetSdk.get().toInt()
+        minSdk = 24
+        targetSdk = 36  // ✅ ACTUALIZADO A 36
         versionCode = 1
         versionName = "1.0"
     }
@@ -76,4 +79,3 @@ android {
 dependencies {
     debugImplementation(compose.uiTooling)
 }
-

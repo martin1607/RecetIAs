@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "869462275609",
+    "project_id": "recetia-s",
+    "storage_bucket": "recetia-s.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:869462275609:android:9e1e89f599ea3ea4e51c88",
+        "android_client_info": {
+          "package_name": "com.recetias.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZYig75a8__01oqhDqd3QKK-BH45XKkA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
